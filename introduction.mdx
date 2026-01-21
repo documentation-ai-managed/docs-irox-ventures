@@ -1,0 +1,101 @@
+---
+title: Introduction to Irox Ventures
+description: Discover Irox Ventures, a comprehensive platform for organizing and managing your project documentation efficiently.
+---
+
+## Overview
+
+Irox Ventures empowers you to create, organize, and manage project documentation with ease. You get a centralized space for all your docs, supporting MDX for rich, interactive content. Streamline workflows for teams by combining version control, collaboration tools, and seamless publishing.
+
+## Key Features
+
+Irox Ventures offers powerful tools tailored for documentation management.
+
+<Columns cols={3}>
+  <Card title="MDX Support" icon="code" href="#mdx-support">
+    Build interactive docs with components like `<Callout>`, `<Steps>`, and `<Tabs>`.
+  </Card>
+  <Card title="Team Collaboration" icon="users" href="#collaboration">
+    Real-time editing, comments, and role-based access keep everyone aligned.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#version-control">
+    Track changes with Git integration and rollback to any version instantly.
+  </Card>
+</Columns>
+
+<Expandable title="Advanced Features" default-open="false">
+  Customize themes with brand colors like `#3B82F6`, embed videos, and use API endpoints at `https://api.example.com` for automation.
+</Expandable>
+
+## Benefits for Teams and Projects
+
+You save time by centralizing scattered docs into one searchable hub. Teams collaborate without email chains, reducing errors and onboarding time. Projects stay documented throughout their lifecycle, from ideation to deployment.
+
+| Benefit | Impact |
+|---------|--------|
+| Centralized Access | Everyone finds docs in seconds |
+| Real-time Updates | No outdated information |
+| Scalable Structure | Grows with your projects |
+
+<Callout kind="success">
+  Teams using Irox Ventures report 40% faster onboarding.
+</Callout>
+
+## Quick Start
+
+Get up and running in minutes.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Visit `https://dashboard.example.com` and sign up with your email.
+  </Step>
+  <Step title="Set Up Space" icon="folder">
+    Create a new documentation space for your project.
+
+````bash
+# Via dashboard UI or CLI
+irox space create my-project --description "Project docs"
+````
+  </Step>
+  <Step title="Add First Doc" icon="file-text">
+    Upload or write your first MDX file.
+
+    <CodeGroup tabs="CLI,Dashboard">
+    ````bash
+    irox doc create introduction.mdx --space my-project
+    ````
+
+    ````bash
+    # Edit directly in dashboard editor
+    ```
+    # Welcome
+    Start writing here.
+    ```
+    ````
+    </CodeGroup>
+  </Step>
+  <Step title="Publish" icon="globe">
+    Preview and publish your docs live.
+  </Step>
+</Steps>
+
+## Quick Navigation
+
+<Columns cols={2}>
+  <Card title="Quickstart Guide" icon="zap" href="/quickstart">
+    Dive into detailed setup instructions.
+  </Card>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure your docs with API keys and tokens.
+  </Card>
+  <Card title="Configuration" icon="settings" href="/configuration">
+    Customize your documentation space.
+  </Card>
+  <Card title="Changelog" icon="git-commit" href="/changelog">
+    Stay updated with the latest releases.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Explore the quickstart next to build your first documentation space.
+</Callout>

@@ -1,0 +1,119 @@
+---
+title: Getting Started with Irox Ventures
+description: Set up your account and create your first documentation space in just a few minutes.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have:
+
+- A modern web browser like Chrome or Firefox
+- An email address for account verification
+- Optional: Node.js installed for CLI usage
+
+<Callout kind="info">
+
+Irox Ventures offers a free tier to get started. Upgrade later for advanced features like team collaboration.
+
+</Callout>
+
+## Create Your Account
+
+Follow these steps to register and log in.
+
+<Steps>
+  <Step title="Visit the Dashboard" icon="monitor">
+    Open your browser and navigate to `https://app.iroxventures.com`.
+  </Step>
+  <Step title="Sign Up" icon="user-plus">
+    Click **Sign Up** and enter your email, password, and display name.
+  </Step>
+  <Step title="Verify Email" icon="mail">
+    Check your inbox for a verification link and click it to activate your account.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the dashboard, enter your credentials, and access your workspace.
+  </Step>
+</Steps>
+
+## Create a New Documentation Space
+
+Organize your project docs in dedicated spaces.
+
+<Steps>
+  <Step title="Click New Space" icon="plus">
+    In the dashboard, select **New Space** from the sidebar.
+  </Step>
+  <Step title="Configure Space" icon="settings">
+    Enter a name like `My Project Docs`, select visibility (`Public` or `Private`), and add a description.
+  </Step>
+  <Step title="Save and Enter" icon="folder">
+    Click **Create**. Your new space opens with a blank homepage ready for content.
+  </Step>
+</Steps>
+
+## Upload Initial Project Files
+
+Add your Markdown files, images, or configs quickly.
+
+<Tabs>
+  <Tab title="Web UI" icon="upload">
+    Drag and drop files into the space editor or click **Upload** in the file panel. Supported formats include `.mdx`, `.md`, images, and PDFs.
+  </Tab>
+  <Tab title="CLI" icon="terminal">
+    Install the CLI and sync your repo.
+
+    <CodeGroup tabs="npm,yarn">
+````bash
+npm install -g @iroxventures/cli
+````
+````bash
+yarn global add @iroxventures/cli
+````
+    </CodeGroup>
+
+    Authenticate and upload:
+
+````bash
+irox login --email your@email.com
+irox space create "My Project Docs"
+irox upload ./docs --space "My Project Docs"
+````
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+
+Use the CLI for Git-integrated workflows. Run `irox --help` for full commands.
+
+</Callout>
+
+## Basic Interface Tour
+
+Explore the main sections.
+
+<Columns cols={3}>
+  <Card title="Editor" icon="edit-3" href="#editor">
+    Write and preview MDX docs with live rendering.
+  </Card>
+  <Card title="File Tree" icon="git-branch" href="#files">
+    Navigate your space's file structure.
+  </Card>
+  <Card title="Publish" icon="globe" href="#publish">
+    Deploy your site with one click.
+  </Card>
+</Columns>
+
+## Next Steps
+
+<Callout kind="success">
+
+Congratulations! You've set up Irox Ventures. Customize your space by adding pages, themes, and integrations.
+
+</Callout>
+
+Explore advanced features:
+
+- Configure custom domains
+- Set up team permissions
+- Integrate with GitHub for auto-syncs

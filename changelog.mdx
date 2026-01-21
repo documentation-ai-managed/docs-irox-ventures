@@ -1,0 +1,123 @@
+---
+title: Changelog
+description: Track the latest updates and improvements to Irox Ventures.
+---
+
+## Recent Releases
+
+Stay informed about new features, bug fixes, and improvements in Irox Ventures. You receive automatic notifications for major releases through your dashboard.
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time collaboration for project docs, enabling multiple users to edit simultaneously.
+- Introduced custom themes with your brand color support, like `#3B82F6` for Irox Ventures.
+
+## Improvements
+
+- Enhanced search with fuzzy matching for faster document discovery.
+- Optimized page load times by `>30%` using advanced caching.
+
+## Bug Fixes
+
+- Fixed markdown rendering issues with nested lists.
+- Resolved export failures for large documentation sites.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["bugfix", "improvement"]}>
+
+## Improvements
+
+- Upgraded MDX parsing engine for better component support.
+- Added keyboard shortcuts for navigation: `<kbd>Ctrl</kbd>+<kbd>K</kbd>` for search.
+
+## Bug Fixes
+
+- Patched authentication token refresh loops.
+- Corrected table alignment in responsive views.
+
+<CodeGroup tabs="Before,After">
+  ```javascript
+  // Before: Manual token refresh
+  if (token.expired) {
+    refreshToken();
+  }
+  ```
+  ```javascript
+  // After: Automatic handling
+  const client = new IroxClient({ autoRefresh: true });
+  ```
+</CodeGroup>
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Launched core documentation workspace with project organization.
+- Integrated version history and rollback for docs.
+
+## Breaking Changes
+
+- Updated API endpoints from `/v0/` to `/v1/`. Migrate using the guide below.
+
+<Callout kind="alert">
+  Update your integrations to avoid disruptions.
+</Callout>
+
+</Update>
+
+## Upcoming Changes
+
+Preview what's next for Irox Ventures:
+
+<Columns cols={2}>
+  <Card title="AI-Powered Editing" icon="zap" href="https://github.com/irox-ventures/roadmap">
+    Smart suggestions and auto-formatting coming in v1.3.0.
+  </Card>
+  <Card title="Advanced Analytics" icon="bar-chart" href="https://github.com/irox-ventures/roadmap">
+    Track doc views and engagement metrics.
+  </Card>
+</Columns>
+
+## Stay Updated
+
+Follow these steps to keep your projects current.
+
+<Steps>
+  <Step title="Subscribe to Releases" icon="bell">
+    Visit your dashboard at `https://dashboard.iroxventures.com` and enable notifications.
+  </Step>
+  <Step title="Check GitHub" icon="github">
+    Watch the repository for detailed notes.
+  </Step>
+  <Step title="Join Community" icon="users">
+    Discuss features on Discord.
+  </Step>
+</Steps>
+
+<ExpandableGroup>
+  <Expandable title="Migration Guide for v1.0.0" default-open="true">
+    For breaking changes, update your API calls:
+
+    ```javascript
+    // Old
+    fetch('https://api.example.com/v0/docs');
+
+    // New
+    fetch('https://api.example.com/v1/docs', {
+      headers: { Authorization: `Bearer ${YOUR_API_KEY}` }
+    });
+    ```
+  </Expandable>
+  <Expandable title="Contribute to Irox Ventures">
+    Fork the repo and submit pull requests for new features.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="tip">
+  Bookmark this page and check monthly for updates. Report issues on GitHub.
+</Callout>

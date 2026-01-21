@@ -1,0 +1,143 @@
+---
+title: Core Concepts in Irox Ventures
+description: Learn the foundational elements of how Irox Ventures structures and handles documentation projects.
+---
+
+## Overview
+
+Irox Ventures provides a robust platform for managing documentation projects. You organize content into spaces, hierarchies, and versions while collaborating seamlessly. These core concepts form the foundation of effective documentation workflows.
+
+<Callout kind="info">
+  Master these concepts to build scalable documentation that grows with your projects.
+</Callout>
+
+## Key Concepts
+
+<Columns cols={2}>
+  <Card title="Documentation Spaces" icon="book-open" href="#documentation-spaces">
+    Isolated environments for projects or teams.
+  </Card>
+  <Card title="Project Hierarchies" icon="layers" href="#project-hierarchies">
+    Nested structure for pages and sections.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#version-control">
+    Track changes with Git integration.
+  </Card>
+  <Card title="Collaboration" icon="users" href="#collaboration">
+    Real-time editing and reviews.
+  </Card>
+</Columns>
+
+## Documentation Spaces
+
+Documentation spaces act as containers for related projects. Create a space for each product, team, or initiative to keep content organized.
+
+You access spaces via the dashboard at `https://dashboard.example.com/spaces`. Each space supports custom permissions and branding.
+
+<Steps>
+  <Step title="Create a Space" icon="plus">
+    Navigate to Spaces > New Space.
+    
+    Enter a name like `API Docs` and select a brand color such as `#3B82F6`.
+  </Step>
+  <Step title="Configure Permissions" icon="shield">
+    Assign roles: Admin, Editor, Viewer.
+  </Step>
+  <Step title="Add Content" icon="file-plus">
+    Upload your first MDX page.
+  </Step>
+</Steps>
+
+## Project Hierarchies
+
+Organize pages into nested hierarchies for intuitive navigation. Top-level pages serve as sections, with subpages for details.
+
+```mermaid
+graph TD
+    A[Space Root] --> B[Introduction]
+    A --> C[API Reference]
+    C --> D[Endpoints]
+    D --> E[Users]
+    B --> F[Quickstart]
+    F --> G[Setup]
+```
+
+This structure mirrors your mental model, making documentation easy to browse.
+
+## Version Control Basics
+
+Irox Ventures integrates with Git for version control. Push changes from your local repo to publish updates.
+
+<CodeGroup tabs="Git CLI,CLI">
+  ```bash
+  git clone https://github.com/your-org/irox-docs.git
+  git checkout -b feature/new-page
+  git add docs/concepts.mdx
+  git commit -m "Add core concepts page"
+  git push origin feature/new-page
+  ```
+  ```bash
+  # Using GitHub CLI
+  gh repo clone your-org/irox-docs
+  git checkout -b feature/collaboration
+  git add .
+  gh pr create --title "Update collaboration docs"
+  ```
+</CodeGroup>
+
+Merge requests trigger previews at `https://preview.example.com/pr/123`.
+
+<Callout kind="tip">
+  Always use descriptive commit messages and branch names like `feature/{topic}`.
+</Callout>
+
+## Collaboration Workflows
+
+Teams collaborate through real-time editing, comments, and approvals.
+
+<Tabs>
+  <Tab title="Real-time Editing" icon="edit-3">
+    Multiple users edit simultaneously. Changes appear live with cursors indicating positions.
+    
+    Use `@mentions` to notify teammates: `@john review this section`.
+  </Tab>
+  <Tab title="Review Process" icon="eye">
+    Submit pages for review. Assign reviewers who add comments.
+    
+    Resolve all comments before merging.
+  </Tab>
+  <Tab title="Notifications" icon="bell">
+    Get email and in-app alerts for mentions, merges, and publishes.
+    
+    Configure at `https://dashboard.example.com/settings/notifications`.
+  </Tab>
+</Tabs>
+
+<Expandable title="Advanced Permissions" default-open="false">
+  Customize roles with granular controls:
+  
+  | Role     | Edit | Publish | Admin |
+  |----------|------|---------|-------|
+  | Viewer   | No   | No      | No    |
+  | Editor   | Yes  | No      | No    |
+  | Admin    | Yes  | Yes     | Yes   |
+</Expandable>
+
+## Best Practices
+
+- Use spaces to separate public and internal docs.
+- Maintain hierarchies under 4 levels deep.
+- Commit atomic changes for easier reviews.
+- Enable version history for rollback.
+
+<Columns cols={3}>
+  <Card title="Quickstart" icon="zap" href="/quickstart">
+    Set up your first project.
+  </Card>
+  <Card title="Authentication" icon="key" href="/authentication">
+    Secure your spaces.
+  </Card>
+  <Card title="Changelog" icon="git-commit" href="/changelog">
+    Track updates.
+  </Card>
+</Columns>
